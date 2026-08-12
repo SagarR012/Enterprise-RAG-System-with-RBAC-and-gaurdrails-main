@@ -195,7 +195,7 @@ MIT License - feel free to use this for learning, portfolio projects, or as a st
 ## 📬 Contact
 
 **Rix**  
-[LinkedIn](https://www.linkedin.com/in/ankit-karmakar-287605323/) | [GitHub](https://github.com/rixssen)
+[LinkedIn](https://www.linkedin.com/in/sagar-r-09923b326) | [GitHub](https://github.com/SagarR012)
 
 ---
 
