@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# ChromaDB
+chroma_hospital/
+*.db
+
+# API Keys
+.env
+*.key
+
+# Dataset
+mtsamples.csv
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
